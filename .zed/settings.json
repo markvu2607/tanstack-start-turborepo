@@ -1,0 +1,28 @@
+{
+  "languages": {
+    "TypeScript": {
+      "language_servers": ["vtsls", "oxlint", "oxfmt"],
+      "formatter": {
+        "language_server": {
+          "name": "oxfmt"
+        }
+      }
+    },
+    "TSX": {
+      "language_servers": ["vtsls", "oxlint", "oxfmt"],
+      "formatter": {
+        "language_server": {
+          "name": "oxfmt"
+        }
+      }
+    },
+    "JSONC": {
+      "language_servers": ["oxfmt"],
+      "formatter": "language_server"
+    },
+    "JSON": {
+      "language_servers": ["oxfmt"],
+      "formatter": "language_server"
+    }
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "name": "@prj-name/typescript-config",
+  "version": "1.0.0",
+  "exports": {
+    "./base.json": "./base.json"
+  }
+}

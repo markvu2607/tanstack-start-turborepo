@@ -1,0 +1,19 @@
+{
+  "$schema": "https://unpkg.com/knip@6/schema.json",
+  "tags": ["-lintignore"],
+  "workspaces": {
+    // "packages/*": {
+    //   "entry": [
+    //     "index.{ts,tsx}",
+    //     "src/index.{ts,tsx}"
+    //   ],
+    //   "project": [
+    //     "**/*.{ts,tsx}"
+    //   ]
+    // },
+    "apps/web": {
+      "entry": ["src/router.tsx", "src/routes/**/*.{ts,tsx}"],
+      "project": ["**/*.{ts,tsx}"],
+    },
+  },
+}

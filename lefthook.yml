@@ -1,0 +1,14 @@
+pre-commit:
+  parallel: true
+  commands:
+    # format:
+    #   glob: "*.{js,ts,jsx,tsx,json,md}"
+    #   run: bun x turbo run fmt {staged_files} && git add {staged_files}
+
+    lint:
+      run: bun x turbo run lint --filter={...[HEAD]}
+
+commit-msg:
+  commands:
+    "lint commit message":
+      run: bun x --no commitlint --edit {1}

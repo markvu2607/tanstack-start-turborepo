@@ -1,0 +1,3 @@
+{
+  "extends": "@prj-name/typescript-config/base.json"
+}

@@ -1,0 +1,8 @@
+{
+  "name": "@prj-name/oxc-config",
+  "version": "1.0.0",
+  "exports": {
+    "./.oxlintrc.json": "./.oxlintrc.json",
+    "./.oxfmtrc.json": "./.oxfmtrc.json"
+  }
+}
