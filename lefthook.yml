@@ -1,9 +1,9 @@
 pre-commit:
   parallel: true
   commands:
-    # format:
-    #   glob: "*.{js,ts,jsx,tsx,json,md}"
-    #   run: bun x turbo run fmt {staged_files} && git add {staged_files}
+    format:
+      glob: "*.{ts,tsx,json,md}"
+      run: bun x oxfmt --write {staged_files} && git add {staged_files}
 
     lint:
       run: bun x turbo run lint --filter={...[HEAD]}
