@@ -25,6 +25,7 @@
               bun
               vtsls
               oxlint
+              oxfmt
               just
               just-lsp
             ];
